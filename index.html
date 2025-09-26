@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GigConnect-Freelance</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body class="bg-gray-50">
+    <!-- Header/Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <h1 class="text-2xl font-bold text-indigo-600 flex items-center">
+                    <i class="fas fa-plug-circle-check mr-2"></i>GigConnect
+                </h1>
+                <nav class="hidden md:flex ml-12 space-x-8">
+                    <a href="#how-it-works" class="text-gray-600 hover:text-indigo-600 font-medium">Hire freelance</a>
+                    <a href="#categories" class="text-gray-600 hover:text-indigo-600 font-medium">Find Work</a>
+                    <a href="#freelancers" class="text-gray-600 hover:text-indigo-600 font-medium">Freelancers</a>
+                    <a href="#gigs" class="text-gray-600 hover:text-indigo-600 font-medium">Find Gigs</a>
+                </nav>
+            </div>
+            <div class="flex items-center space-x-4">
+                <a href="sing.html"><button class="text-gray-600 hover:text-indigo-600 font-medium hidden md:block">Sign In</button> </a>
+                <button class="bg-indigo-600 text-white px-4 py-2 rounded-md font-medium hover:bg-indigo-700 transition">Join Now</button>
+                <button class="md:hidden text-gray-600" id="menu-toggle">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu fixed top-0 left-0 w-64 h-full bg-white shadow-lg z-50 p-6">
+        <div class="flex justify-between items-center mb-10">
+            <h2 class="text-xl font-bold text-indigo-600">
+                <i class="fas fa-plug-circle-check mr-2"></i>GigConnect
+            </h2>
+            <button class="text-gray-600" id="menu-close">
+                <i class="fas fa-times text-xl"></i>
+            </button>
+        </div>
+        <nav class="flex flex-col space-y-6">
+            <a href="#how-it-works" class="text-gray-600 hover:text-indigo-600 font-medium">How It Works</a>
+            <a href="#categories" class="text-gray-600 hover:text-indigo-600 font-medium">Categories</a>
+            <a href="#freelancers" class="text-gray-600 hover:text-indigo-600 font-medium">Freelancers</a>
+            <a href="#gigs" class="text-gray-600 hover:text-indigo-600 font-medium">Find Gigs</a>
+            <a href="#" class="text-gray-600 hover:text-indigo-600 font-medium">Sign In</a>
+            <button class="bg-indigo-600 text-white px-4 py-2 rounded-md font-medium hover:bg-indigo-700 transition w-full">Join Now</button>
+        </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-pattern py-20 text-white">
+        <div class="container mx-auto px-4 py-16 flex flex-col items-center text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">Connect with Local Freelancers & Clients</h1>
+            <p class="text-xl max-w-2xl mb-8">Find the perfect freelance services for your business or offer your skills to local clients in your area.</p>
+            <div class="flex flex-col sm:flex-row gap-4 w-full max-w-xl search-inputs">
+                <input type="text" placeholder="Search for services..." class="px-6 py-3 rounded-md text-gray-800 flex-grow">
+                <input type="text" placeholder="Location" class="px-6 py-3 rounded-md text-gray-800 sm:w-40">
+                <button class="btn-primary px-6 py-3 rounded-md font-medium">Search</button>
+            </div>
+            <div class="mt-10 flex flex-wrap justify-center gap-6">
+                <div class="flex items-center">
+                    <i class="fas fa-check-circle text-indigo-400 mr-2"></i>
+                    <span>Secure Payments</span>
+                </div>
+                <div class="flex items-center">
+                    <i class="fas fa-check-circle text-indigo-400 mr-2"></i>
+                    <span>Verified Freelancers</span>
+                </div>
+                <div class="flex items-center">
+                    <i class="fas fa-check-circle text-indigo-400 mr-2"></i>
+                    <span>24/7 Support</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="stats-counter p-6">
+                    <h3 class="text-4xl font-bold text-indigo-600">5,000+</h3>
+                    <p class="text-gray-600">Active Freelancers</p>
+                </div>
+                <div class="stats-counter p-6">
+                    <h3 class="text-4xl font-bold text-indigo-600">12,500+</h3>
+                    <p class="text-gray-600">Completed Gigs</p>
+                </div>
+                <div class="stats-counter p-6">
+                    <h3 class="text-4xl font-bold text-indigo-600">$1.2M+</h3>
+                    <p class="text-gray-600">Earned by Freelancers</p>
+                </div>
+                <div class="stats-counter p-6">
+                    <h3 class="text-4xl font-bold text-indigo-600">95%</h3>
+                    <p class="text-gray-600">Client Satisfaction</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-4">How GigConnect Works</h2>
+            <p class="text-gray-600 text-center max-w-2xl mx-auto mb-12">Get started in just a few simple steps and connect with top talent in your area.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-md text-center">
+                    <div class="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-user-plus text-indigo-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">1. Create an Account</h3>
+                    <p class="text-gray-600">Sign up as a client or freelancer and set up your profile in minutes.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-lg shadow-md text-center">
+                    <div class="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-search text-indigo-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">2. Find or Post Gigs</h3>
+                    <p class="text-gray-600">Browse available gigs or post your project with specific requirements.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-lg shadow-md text-center">
+                    <div class="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-handshake text-indigo-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">3. Connect & Work</h3>
+                    <p class="text-gray-600">Communicate securely, agree on terms, and get your work done.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-4">Popular Categories</h2>
+            <p class="text-gray-600 text-center max-w-2xl mx-auto mb-12">Browse services by category to find the skills you need</p>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="category-card bg-gray-50 p-6 rounded-lg text-center cursor-pointer transition">
+                    <div class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-laptop-code text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="font-semibold">Web Development</h3>
+                    <p class="text-gray-600 text-sm mt-2">1,240 freelancers</p>
+                </div>
+                
+                <div class="category-card bg-gray-50 p-6 rounded-lg text-center cursor-pointer transition">
+                    <div class="w-14 h-14 bg-green-100 rounded-lg flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-pencil-alt text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="font-semibold">Content Writing</h3>
+                    <p class="text-gray-600 text-sm mt-2">850 freelancers</p>
+                </div>
+                
+                <div class="category-card bg-gray-50 p-6 rounded-lg text-center cursor-pointer transition">
+                    <div class="w-14 h-14 bg-purple-100 rounded-lg flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-paint-brush text-purple-600 text-2xl"></i>
+                    </div>
+                    <h3 class="font-semibold">Graphic Design</h3>
+                    <p class="text-gray-600 text-sm mt-2">1,025 freelancers</p>
+                </div>
+                
+                <div class="category-card bg-gray-50 p-6 rounded-lg text-center cursor-pointer transition">
+                    <div class="w-14 h-14 bg-red-100 rounded-lg flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-camera text-red-600 text-2xl"></i>
+                    </div>
+                    <h3 class="font-semibold">Photography</h3>
+                    <p class="text-gray-600 text-sm mt-2">620 freelancers</p>
+                </div>
+                
+                <div class="category-card bg-gray-50 p-6 rounded-lg text-center cursor-pointer transition">
+                    <div class="w-14 h-14 bg-yellow-100 rounded-lg flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-chart-line text-yellow-600 text-2xl"></i>
+                    </div>
+                    <h3 class="font-semibold">Digital Marketing</h3>
+                    <p class="text-gray-600 text-sm mt-2">780 freelancers</p>
+                </div>
+                
+                <div class="category-card bg-gray-50 p-6 rounded-lg text-center cursor-pointer transition">
+                    <div class="w-14 h-14 bg-indigo-100 rounded-lg flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-video text-indigo-600 text-2xl"></i>
+                    </div>
+                    <h3 class="font-semibold">Video Editing</h3>
+                    <p class="text-gray-600 text-sm mt-2">540 freelancers</p>
+                </div>
+                
+                <div class="category-card bg-gray-50 p-6 rounded-lg text-center cursor-pointer transition">
+                    <div class="w-14 h-14 bg-pink-100 rounded-lg flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-mobile-alt text-pink-600 text-2xl"></i>
+                    </div>
+                    <h3 class="font-semibold">App Development</h3>
+                    <p class="text-gray-600 text-sm mt-2">920 freelancers</p>
+                </div>
+                
+                <div class="category-card bg-gray-50 p-6 rounded-lg text-center cursor-pointer transition">
+                    <div class="w-14 h-14 bg-teal-100 rounded-lg flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-bullhorn text-teal-600 text-2xl"></i>
+                    </div>
+                    <h3 class="font-semibold">Social Media</h3>
+                    <p class="text-gray-600 text-sm mt-2">670 freelancers</p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <button class="btn-primary px-6 py-3 rounded-md font-medium">View All Categories</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Freelancers -->
+    <section id="freelancers" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-4">Featured Freelancers</h2>
+            <p class="text-gray-600 text-center max-w-2xl mx-auto mb-12">Connect with top-rated professionals in your area</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Freelancer Card 1 -->
+                <div class="freelancer-card bg-white rounded-lg shadow-md overflow-hidden transition">
+                    <div class="p-6">
+                        <div class="flex items-center">
+                            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1287&q=80" alt="Freelancer" class="w-16 h-16 rounded-full object-cover">
+                            <div class="ml-4">
+                                <h3 class="font-semibold">Michael Chen</h3>
+                                <p class="text-indigo-600">Web Developer</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center mt-4">
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="text-gray-600 ml-2">4.5 (32 reviews)</span>
+                        </div>
+                        <p class="text-gray-600 mt-4">Full-stack developer specializing in React, Node.js, and MongoDB applications.</p>
+                        <div class="mt-4">
+                            <span class="inline-block bg-gray-100 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2">React</span>
+                            <span class="inline-block bg-gray-100 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2">Node.js</span>
+                            <span class="inline-block bg-gray-100 rounded-full px-3 py-1 text-sm font-semibold text-gray-700">MongoDB</span>
+                        </div>
+                    </div>
+                    <div class="px-6 py-4 bg-gray-50 flex justify-between items-center">
+                        <div>
+                            <span class="text-gray-600 text-sm">Starting at</span>
+                            <span class="font-semibold">$45/hr</span>
+                        </div>
+                        <button class="text-indigo-600 font-medium">View Profile</button>
+                    </div>
+                </div>
+                
+                <!-- Freelancer Card 2 -->
+                <div class="freelancer-card bg-white rounded-lg shadow-md overflow-hidden transition">
+                    <div class="p-6">
+                        <div class="flex items-center">
+                            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1361&q=80" alt="Freelancer" class="w-16 h-16 rounded-full object-cover">
+                            <div class="ml-4">
+                                <h3 class="font-semibold">Sarah Johnson</h3>
+                                <p class="text-indigo-600">Graphic Designer</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center mt-4">
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="text-gray-600 ml-2">5.0 (28 reviews)</span>
+                        </div>
+                        <p class="text-gray-600 mt-4">Creative designer with 8+ years of experience in branding and digital design.</p>
+                        <div class="mt-4">
+                            <span class="inline-block bg-gray-100 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2">UI/UX</span>
+                            <span class="inline-block bg-gray-100 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2">Branding</span>
+                            <span class="inline-block bg-gray-100 rounded-full px-3 py-1 text-sm font-semibold text-gray-700">Illustration</span>
+                        </div>
+                    </div>
+                    <div class="px-6 py-4 bg-gray-50 flex justify-between items-center">
+                        <div>
+                            <span class="text-gray-600 text-sm">Starting at</span>
+                            <span class="font-semibold">$50/hr</span>
+                        </div>
+                        <button class="text-indigo-600 font-medium">View Profile</button>
+                    </div>
+                </div>
+                
+                <!-- Freelancer Card 3 -->
+                <div class="freelancer-card bg-white rounded-lg shadow-md overflow-hidden transition">
+                    <div class="p-6">
+                        <div class="flex items-center">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1287&q=80" alt="Freelancer" class="w-16 h-16 rounded-full object-cover">
+                            <div class="ml-4">
+                                <h3 class="font-semibold">David Wilson</h3>
+                                <p class="text-indigo-600">Content Writer</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center mt-4">
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span class="text-gray-600 ml-2">4.0 (41 reviews)</span>
+                        </div>
+                        <p class="text-gray-600 mt-4">SEO content specialist creating engaging copy that ranks well and converts readers.</p>
+                        <div class="mt-4">
+                            <span class="inline-block bg-gray-100 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2">SEO</span>
+                            <span class="inline-block bg-gray-100 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2">Blogging</span>
+                            <span class="inline-block bg-gray-100 rounded-full px-3 py-1 text-sm font-semibold text-gray-700">Copywriting</span>
+                        </div>
+                    </div>
+                    <div class="px-6 py-4 bg-gray-50 flex justify-between items-center">
+                        <div>
+                            <span class="text-gray-600 text-sm">Starting at</span>
+                            <span class="font-semibold">$35/hr</span>
+                        </div>
+                        <button class="text-indigo-600 font-medium">View Profile</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <button class="btn-primary px-6 py-3 rounded-md font-medium">Browse All Freelancers</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recent Gigs Section -->
+    <section id="gigs" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-4">Recently Posted Gigs</h2>
+            <p class="text-gray-600 text-center max-w-2xl mx-auto mb-12">Find local projects that match your skills</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Gig Card 1 -->
+                <div class="gig-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h3 class="font-semibold text-lg">Website Redesign for Local Restaurant</h3>
+                                <p class="text-gray-600 text-sm mt-1">Posted 2 hours ago</p>
+                            </div>
+                            <span class="bg-green-100 text-green-800 text-xs font-medium px-2 py-1 rounded">Budget: $800-$1200</span>
+                        </div>
+                        <p class="text-gray-600 mt-4">Looking for a web designer to redesign our restaurant website. Must be mobile responsive and modern looking.</p>
+                        <div class="mt-4">
+                            <span class="inline-block bg-gray-100 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2">Web Design</span>
+                            <span class="inline-block bg-gray-100 rounded-full px-3 py-1 text-sm font-semibold text-gray-700">WordPress</span>
+                        </div>
+                    </div>
+                    <div class="px-6 py-4 bg-gray-50 flex justify-between items-center">
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-gray-400 mr-2"></i>
+                            <span class="text-sm text-gray-600">Seattle, WA</span>
+                        </div>
+                        <button class="text-indigo-600 font-medium">Apply Now</button>
+                    </div>
+                </div>
+                
+                <!-- Gig Card 2 -->
+                <div class="gig-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h3 class="font-semibold text-lg">Mobile App UI/UX Designer</h3>
+                                <p class="text-gray-600 text-sm mt-1">Posted 1 day ago</p>
+                            </div>
+                            <span class="bg-green-100 text-green-800 text-xs font-medium px-2 py-1 rounded">Budget: $1500-$2500</span>
+                        </div>
+                        <p class="text-gray-600 mt-4">Need an experienced UI/UX designer to create wireframes and prototypes for a fitness tracking app.</p>
+                        <div class="mt-4">
+                            <span class="inline-block bg-gray-100 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2">UI/UX</span>
+                            <span class="inline-block bg-gray-100 rounded-full px-3 py-1 text-sm font-semibold text-gray-700">Figma</span>
+                        </div>
+                    </div>
+                    <div class="px-6 py-4 bg-gray-50 flex justify-between items-center">
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-gray-400 mr-2"></i>
+                            <span class="text-sm text-gray-600">Remote</span>
+                        </div>
+                        <button class="text-indigo-600 font-medium">Apply Now</button>
+                    </div>
+                </div>
+                
+                <!-- Gig Card 3 -->
+                <div class="gig-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h3 class="font-semibold text-lg">Social Media Content Creator</h3>
+                                <p class="text-gray-600 text-sm mt-1">Posted 3 days ago</p>
+                            </div>
+                            <span class="bg-green-100 text-green-800 text-xs font-medium px-2 py-1 rounded">Budget: $300-$500</span>
+                        </div>
+                        <p class="text-gray-600 mt-4">Looking for a creative content creator to manage our Instagram and TikTok accounts for a month.</p>
+                        <div class="mt-4">
+                            <span class="inline-block bg-gray-100 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2">Social Media</span>
+                            <span class="inline-block bg-gray-100 rounded-full px-3 py-1 text-sm font-semibold text-gray-700">Content Creation</span>
+                        </div>
+                    </div>
+                    <div class="px-6 py-4 bg-gray-50 flex justify-between items-center">
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-gray-400 mr-2"></i>
+                            <span class="text-sm text-gray-600">Los Angeles, CA</span>
+                        </div>
+                        <button class="text-indigo-600 font-medium">Apply Now</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <button class="btn-primary px-6 py-3 rounded-md font-medium">View All Gigs</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-16 bg-indigo-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-4">What Our Users Say</h2>
+            <p class="text-gray-600 text-center max-w-2xl mx-auto mb-12">Hear from freelancers and clients who have found success on GigConnect</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card bg-white p-6 rounded-lg shadow-md">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6">"GigConnect has completely transformed how I find freelance work. The local focus means I get clients I can actually meet with in person when needed."</p>
+                    <div class="flex items-center">
+                        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1287&q=80" alt="User" class="w-12 h-12 rounded-full object-cover">
+                        <div class="ml-4">
+                            <h3 class="font-semibold">Michael Chen</h3>
+                            <p class="text-indigo-600 text-sm">Web Developer</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card bg-white p-6 rounded-lg shadow-md">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6">"As a small business owner, finding reliable local talent was always a challenge. With GigConnect, I found a fantastic designer within miles of my office!"</p>
+                    <div class="flex items-center">
+                        <img src="https://images.unsplash.com/photo-1552058544-f2b08422138a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1299&q=80" alt="User" class="w-12 h-12 rounded-full object-cover">
+                        <div class="ml-4">
+                            <h3 class="font-semibold">Lisa Thompson</h3>
+                            <p class="text-indigo-600 text-sm">Restaurant Owner</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card bg-white p-6 rounded-lg shadow-md">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6">"The secure payment system gives me peace of mind, and the review system helps me build my reputation. I've doubled my income since joining GigConnect."</p>
+                    <div class="flex items-center">
+                        <img src="https://images.unsplash.com/photo-1567532939604-b6b5b0db2604?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1287&q=80" alt="User" class="w-12 h-12 rounded-full object-cover">
+                        <div class="ml-4">
+                            <h3 class="font-semibold">Jessica Rivera</h3>
+                            <p class="text-indigo-600 text-sm">Graphic Designer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-indigo-600 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-6">Ready to Get Started?</h2>
+            <p class="text-xl max-w-2xl mx-auto mb-10">Join thousands of freelancers and clients who are building their businesses and finding local talent on GigConnect.</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <button class="bg-white text-indigo-600 px-8 py-3 rounded-md font-medium hover:bg-gray-100 transition">Sign Up as Freelancer</button>
+                <button class="bg-indigo-800 text-white px-8 py-3 rounded-md font-medium hover:bg-indigo-700 transition">Post a Gig</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 flex items-center">
+                        <i class="fas fa-plug-circle-check mr-2"></i>GigConnect
+                    </h3>
+                    <p class="text-gray-400">Connecting local talent with businesses in need of freelance services.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold text-lg mb-4">For Freelancers</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">How to Find Gigs</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Create Profile</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Membership</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Success Stories</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold text-lg mb-4">For Clients</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">How to Hire</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Post a Gig</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Payment Methods</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Enterprise Solutions</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold text-lg mb-4">Company</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">About Us</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Careers</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Contact Us</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400">© 2025 GigConnect. All rights reserved.</p>
+                <div class="flex space-x-4 mt-4 md:mt-0">
+                    <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu functionality
+        const menuToggle = document.getElementById('menu-toggle');
+        const menuClose = document.getElementById('menu-close');
+        const mobileMenu = document.querySelector('.mobile-menu');
+        
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        });
+        
+        menuClose.addEventListener('click', () => {
+            mobileMenu.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        });
+        
+        // Close menu when clicking on links
+        const menuLinks = document.querySelectorAll('.mobile-menu a');
+        menuLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            });
+        });
+        
+        // Counter animation for stats
+        const counters = document.querySelectorAll('.stats-counter h3');
+        const speed = 200;
+        
+        const isInViewport = (element) => {
+            const rect = element.getBoundingClientRect();
+            return (
+                rect.top >= 0 &&
+                rect.left >= 0 &&
+                rect.bottom <= (window.innerHeight || document.documentElement.clientHeight) &&
+                rect.right <= (window.innerWidth || document.documentElement.clientWidth)
+            );
+        };
+        
+        let counted = false;
+        
+        const startCounting = () => {
+            if (counted) return;
+            
+            const firstCounter = document.querySelector('.stats-counter');
+            if (isInViewport(firstCounter)) {
+                counted = true;
+                
+                counters.forEach(counter => {
+                    const updateCount = () => {
+                        const target = +counter.innerText.replace('+', '');
+                        const count = +counter.innerText.replace('+', '');
+                        
+                        // Animate counter
+                        const inc = target / speed;
+                        
+                        if(count < target) {
+                            counter.innerText = Math.ceil(count + inc) + '+';
+                            setTimeout(updateCount, 1);
+                        } else {
+                            counter.innerText = target + '+';
+                        }
+                    };
+                    
+                    updateCount();
+                });
+            }
+        };
+        
+        window.addEventListener('scroll', startCounting);
+        // Initial check in case counters are already in view
+        startCounting();
+        
+        // Simulate button clicks
+        const buttons = document.querySelectorAll('button');
+        buttons.forEach(button => {
+            if(!button.getAttribute('onclick') && button.id !== 'menu-toggle') {
+                button.addEventListener('click', function() {
+                    if(this.textContent.includes('Apply') || this.textContent.includes('Profile')) {
+                        alert('Please sign up or login to ' + this.textContent);
+                    } else if(this.textContent.includes('View All')) {
+                        alert('Showing all ' + this.textContent.replace('View All ', ''));
+                    } else if(this.textContent.includes('Join Now') || this.textContent.includes('Sign Up')) {
+                        alert('Redirecting to registration page...');
+                    } else if(this.textContent.includes('Search')) {
+                        const searchInput = document.querySelector('input[type="text"]');
+                        if(searchInput.value.trim() === '') {
+                            alert('Please enter a search term');
+                        } else {
+                            alert('Searching for: ' + searchInput.value);
+                        }
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
